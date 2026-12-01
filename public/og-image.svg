@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#44101f"/>
+      <stop offset="1" stop-color="#7a1f3d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g opacity=".9">
+    <rect x="760" y="50" width="130" height="530" rx="10" fill="#e0b44c" transform="rotate(-7 825 315)"/>
+    <rect x="880" y="30" width="130" height="530" rx="10" fill="#1f3f8f"/>
+    <rect x="1000" y="55" width="130" height="530" rx="10" fill="#2f7d4f" transform="rotate(7 1065 320)"/>
+  </g>
+  <text x="70" y="250" font-family="Georgia, serif" font-size="76" fill="#ffffff">Sri Tripura</text>
+  <text x="70" y="330" font-family="Georgia, serif" font-size="46" fill="#e0b44c">Sarees and Fancy Collection</text>
+  <text x="70" y="420" font-family="Arial, sans-serif" font-size="32" fill="#f8e4e1">A Complete Destination for Women's Fashion</text>
+</svg>

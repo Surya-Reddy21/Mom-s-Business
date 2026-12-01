@@ -1,0 +1,71 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Playfair Display Variable', Georgia, 'Times New Roman', serif;
+
+  --color-ink: #2b1b1f;
+  --color-ink-soft: #5a4a4f;
+  --color-cream: #fbf6ee;
+  --color-parchment: #f1e6d3;
+  --color-blush: #f8e4e1;
+
+  --color-maroon-50: #fcf0f3;
+  --color-maroon-100: #f7dce3;
+  --color-maroon-200: #ecb5c4;
+  --color-maroon-500: #b43a5e;
+  --color-maroon-600: #96294a;
+  --color-maroon-700: #7a1f3d;
+  --color-maroon-800: #5f1730;
+  --color-maroon-900: #44101f;
+
+  --color-gold-100: #f8ecc9;
+  --color-gold-300: #e3be5a;
+  --color-gold-400: #d4a53a;
+  --color-gold-600: #a2741a;
+  --color-gold-700: #7d5710;
+
+  --color-leaf-100: #dcefe2;
+  --color-leaf-700: #17613a;
+  --color-leaf-800: #104a2c;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    line-height: 1.6;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-gold-600);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
